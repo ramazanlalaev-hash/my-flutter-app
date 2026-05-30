@@ -1,0 +1,69 @@
+name: insta_bot_app
+description: "SaaS-платформа AI-ботов для Instagram Direct"
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.5.0
+  flutter: ">=3.24.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+    # 🌐 OAuth + Deep Links
+  url_launcher: ^6.3.1
+  app_links: ^6.3.2
+  device_info_plus: ^11.2.0
+
+  
+  # 🔐 .env файл
+  flutter_dotenv: ^5.2.1
+  
+  # ☁️ Supabase
+  supabase_flutter: ^2.8.0
+  
+  # 🤖 Gemini AI
+  google_generative_ai: ^0.4.6
+  
+  # 🌐 HTTP
+  http: ^1.2.2
+  dio: ^5.7.0
+  
+  # ⚡ State management (без code generation в MVP)
+  flutter_riverpod: ^2.6.1
+  
+  # 🧭 Навигация
+  go_router: ^14.6.2
+  
+  # 💾 Хранилище
+  shared_preferences: ^2.3.3
+  hive_flutter: ^1.1.0
+  
+  # 🖼️ Изображения
+  cached_network_image: ^3.4.1
+  image_picker: ^1.1.2
+  photo_view: ^0.15.0
+  
+  # 🎨 UI
+  flutter_svg: ^2.0.12
+  google_fonts: ^6.2.1
+  flutter_animate: ^4.5.2
+  
+  # 📅 Даты
+  intl: ^0.19.0
+  
+  # 📝 Логи
+  logger: ^2.5.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  build_runner: ^2.4.13
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - .env
